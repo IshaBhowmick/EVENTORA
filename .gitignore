@@ -1,0 +1,9 @@
+/vendor/
+/razor_pay/config.local.php
+/email/email_config.local.php
+/INDEX/google_oauth_config.local.php
+/image/events/upload_*
+/image/categories/upload_*
+*.log
+.DS_Store
+Thumbs.db
